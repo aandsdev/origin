@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Access Restricted | A&amp;S Origin™</title>
+  <meta name="description" content="Access to A&amp;S Origin™ is currently unavailable in your region due to regional access restrictions.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#000316">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #000316;
+      --text-primary: #F6F6F8;
+      --text-secondary: #D0D2DC;
+      --line: rgba(246, 246, 248, 0.10);
+      --font-heading: "Sora", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-body: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    .brand {
+      padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1.5rem, 5vw, 3.5rem);
+      font-family: var(--font-heading);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--text-primary);
+    }
+
+    .brand sup {
+      font-size: 0.6em;
+      vertical-align: super;
+      line-height: 0;
+      color: var(--text-secondary);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(2rem, 6vw, 4rem) clamp(1.5rem, 5vw, 3rem);
+    }
+
+    .notice {
+      width: 100%;
+      max-width: 34rem;
+      text-align: center;
+      animation: appear 0.6s ease-out both;
+    }
+
+    .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4rem;
+      height: 4rem;
+      margin-bottom: clamp(2rem, 5vw, 2.75rem);
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--text-secondary);
+    }
+
+    .icon svg { width: 1.625rem; height: 1.625rem; }
+
+    .eyebrow {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.875rem, 5vw, 2.625rem);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .divider {
+      width: 2.5rem;
+      height: 1px;
+      margin: clamp(1.75rem, 4vw, 2.25rem) auto;
+      border: 0;
+      background: var(--line);
+    }
+
+    .message {
+      font-size: clamp(1rem, 2.2vw, 1.0625rem);
+      font-weight: 400;
+      line-height: 1.7;
+      color: var(--text-primary);
+    }
+
+    .message + .message { margin-top: 1.25rem; }
+
+    .message.secondary {
+      font-size: 0.9375rem;
+      font-weight: 300;
+      color: var(--text-secondary);
+    }
+
+    .contact {
+      margin-top: clamp(1.75rem, 4vw, 2.25rem);
+      font-style: normal;
+    }
+
+    .contact a {
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      color: var(--text-primary);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(246, 246, 248, 0.28);
+      padding-bottom: 0.125rem;
+      transition: border-color 0.2s ease;
+      word-break: break-word;
+    }
+
+    .contact a:hover { border-bottom-color: var(--text-primary); }
+
+    .contact a:focus-visible {
+      outline: 1px solid var(--text-primary);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    footer {
+      padding: clamp(1.5rem, 4vw, 2.25rem) clamp(1.5rem, 5vw, 3.5rem);
+      border-top: 1px solid var(--line);
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 0.8125rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: var(--text-secondary);
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 480px) {
+      .brand { text-align: center; }
+      .message br { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="brand" aria-label="A&amp;S Origin">
+    A&amp;S Origin<sup>™</sup>
+  </header>
+
+  <main>
+    <section class="notice" aria-labelledby="title">
+      <div class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+          <path d="M12 2.75 4.5 5.5v5.75c0 4.6 3.1 8.55 7.5 9.95 4.4-1.4 7.5-5.35 7.5-9.95V5.5L12 2.75Z"/>
+          <path d="M9 12h6"/>
+        </svg>
+      </div>
+
+      <p class="eyebrow">Regional Access Policy</p>
+      <h1 id="title">Access Restricted</h1>
+
+      <hr class="divider">
+
+      <p class="message">
+        Access to A&amp;S Origin™ is currently unavailable in your region due to regional access restrictions.
+      </p>
+      <p class="message secondary">
+        If you believe this restriction has been applied incorrectly, please contact our support team at the email address below.
+      </p>
+
+      <address class="contact">
+        <a href="mailto:origin@aandsglobal.com">origin@aandsglobal.com</a>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2027 A&amp;S Holding. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
